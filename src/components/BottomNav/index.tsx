@@ -25,7 +25,7 @@ const BottomNav: React.FunctionComponent<Props> = ({ dueCount, className, ...pro
 
     const isActive = useCallback((tab: Tab): boolean => {
         if (tab.id === 'plants') {
-            return pathname === '/' || pathname.startsWith('/plants');
+            return pathname.startsWith('/plants');
         }
 
         return pathname === tab.href;

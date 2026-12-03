@@ -21,6 +21,9 @@
     --color-red-100: #f7e3de;
     --color-blue-ink: #2f5673;
     --color-blue-100: #dbe7f1;
+    --color-line: rgb(28 37 32 / 0.14);
+    --color-line-soft: rgb(28 37 32 / 0.08);
+    --container-page: 73rem;
     --text-note: 0.875rem;
     --text-h1: 1.625rem;
     --radius-btn: 0.875rem;

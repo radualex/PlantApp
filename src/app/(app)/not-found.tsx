@@ -17,7 +17,7 @@ const NotFound = ({ className, ...props }: Props) => {
             </div>
             <h1 className={styles.title}>Page not found</h1>
             <p>The page you are looking for could not be found.</p>
-            <Link href="/" className={styles.home}>Back to my plants</Link>
+            <Link href="/plants" className={styles.home}>Back to my plants</Link>
         </div>
     );
 };

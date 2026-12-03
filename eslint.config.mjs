@@ -169,6 +169,9 @@ const config = configure([{
                 label: 'Routes',
                 matches: /\/route$/.source
             }, {
+                label: 'Assets',
+                matches: /\/assets\//.source
+            }, {
                 label: 'Styles',
                 matches: /\.(css|scss)$/.source
             }, {

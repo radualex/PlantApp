@@ -35,7 +35,7 @@ describe('<BottomNav />', () => {
 
     it.each([{
         label: 'My Plants',
-        href: '/'
+        href: '/plants'
     }, {
         label: 'Identify',
         href: '/identify'
@@ -56,7 +56,7 @@ describe('<BottomNav />', () => {
     });
 
     it.each([{
-        pathname: '/',
+        pathname: '/plants',
         active: 'My Plants'
     }, {
         pathname: '/plants/plant-1',

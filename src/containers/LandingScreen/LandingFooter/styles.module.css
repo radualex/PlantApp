@@ -1,0 +1,38 @@
+@reference '../../../app/globals.css';
+
+.root {
+    @apply border-t border-line pt-8 pb-10;
+}
+
+.inner {
+    @apply
+        mx-auto grid w-full max-w-page gap-4 px-5
+        md:px-8
+        lg:px-10
+        tablet:grid-cols-[auto_minmax(0,1fr)] tablet:items-center
+    ;
+}
+
+.wordmark {
+    @apply
+        inline-flex items-center gap-2 text-[1.125rem] font-extrabold tracking-[-0.02em] text-green-900
+    ;
+}
+
+.links {
+    @apply
+        flex flex-wrap items-center gap-3
+        tablet:justify-end
+    ;
+}
+
+.link {
+    @apply ui-text-link;
+}
+
+.note {
+    @apply
+        text-note text-ink-soft
+        tablet:col-span-2
+    ;
+}

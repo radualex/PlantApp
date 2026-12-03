@@ -141,7 +141,7 @@ const PlantDetail: React.FunctionComponent<Props> = ({ plant, className, ...prop
                 title: 'Plant deleted.'
             });
 
-            router.push('/');
+            router.push('/plants');
         } catch (reason) {
             console.error('Failed to delete plant', reason);
             showToast({
@@ -195,7 +195,7 @@ const PlantDetail: React.FunctionComponent<Props> = ({ plant, className, ...prop
 
     return (
         <div className={classes} {...props}>
-            <Link href="/" className={styles.backBtn}>
+            <Link href="/plants" className={styles.backBtn}>
                 <ArrowLeft size="1rem" aria-hidden />
                 My Plants
             </Link>

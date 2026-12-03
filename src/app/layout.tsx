@@ -18,7 +18,10 @@ const font = localFont({
     display: 'swap'
 });
 
+const AUTH_BASE_URL = process.env.BETTER_AUTH_URL;
+
 export const metadata: Metadata = {
+    metadataBase: new URL(AUTH_BASE_URL?.length ? AUTH_BASE_URL : 'https://sprout.radualex.me'),
     title: {
         default: 'Sprout — Plant Tracker',
         template: '%s · Sprout'

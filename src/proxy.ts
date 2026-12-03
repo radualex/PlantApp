@@ -10,14 +10,22 @@ export const proxy = (request: NextRequest) => {
     const { pathname } = request.nextUrl;
     const isLoggedIn = Boolean(getSessionCookie(request));
     const isAuthPage = pathname === '/login' || pathname === '/signup';
-    const isPublicPage = isAuthPage || pathname === '/forgot-password' || pathname.startsWith(`${RESET_PASSWORD_PATH}/`);
+    const isPublicPage = isAuthPage || pathname === '/' || pathname === '/forgot-password' || pathname.startsWith(`${RESET_PASSWORD_PATH}/`);
 
     if (!isLoggedIn && !isPublicPage) {
         return NextResponse.redirect(new URL('/login', request.url));
     }
 
     if (isLoggedIn && isAuthPage) {
-        return NextResponse.redirect(new URL('/', request.url));
+        return NextResponse.redirect(new URL('/plants', request.url));
+    }
+
+    if (isLoggedIn && pathname === '/') {
+        return NextResponse.redirect(new URL('/plants', request.url));
+    }
+
+    if (!isLoggedIn && pathname === '/' && request.nextUrl.searchParams.get('source') === 'homescreen') {
+        return NextResponse.redirect(new URL('/login', request.url));
     }
 
     return NextResponse.next();

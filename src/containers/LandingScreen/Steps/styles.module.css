@@ -1,0 +1,65 @@
+@reference '../../../app/globals.css';
+
+.root {
+    @apply
+        py-13
+        md:py-17
+        lg:py-20
+    ;
+}
+
+.container {
+    @apply
+        mx-auto w-full max-w-page px-5
+        md:px-8
+        lg:px-10
+    ;
+}
+
+.head {
+    @apply
+        mb-7
+        desktop:mb-9
+    ;
+}
+
+.heading {
+    @apply
+        text-[1.75rem] leading-[1.15] font-extrabold tracking-[-0.022em] text-green-900
+        tablet:text-[2.25rem]
+        desktop:text-[2.75rem]
+    ;
+}
+
+.secNum {
+    @apply
+        mr-2.5 inline-block align-[0.28em] text-[0.8125rem] font-extrabold tracking-[0.06em]
+        text-green-700
+    ;
+}
+
+.steps {
+    @apply w-full list-none p-0;
+}
+
+.step {
+    @apply
+        grid grid-cols-[3rem_minmax(0,1fr)] items-center gap-4 border-t border-line py-4.5
+        desktop:grid-cols-[3.75rem_minmax(0,1fr)]
+    ;
+
+    &:last-child {
+        @apply border-b;
+    }
+}
+
+.stepNum {
+    @apply
+        text-[1.875rem] leading-none font-extrabold tracking-[-0.02em] text-green-500
+        desktop:text-[2.25rem]
+    ;
+}
+
+.stepText {
+    @apply text-[1.0625rem] font-semibold text-ink;
+}

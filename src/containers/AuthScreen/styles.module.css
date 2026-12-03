@@ -16,6 +16,10 @@
     @apply text-[2.75rem] leading-none;
 }
 
+.home {
+    @apply flex flex-col items-center gap-1.5 text-inherit no-underline;
+}
+
 .sub {
     @apply m-0 text-ink-soft;
 }

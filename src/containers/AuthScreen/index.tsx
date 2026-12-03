@@ -110,7 +110,7 @@ const AuthScreen: React.FunctionComponent<Props> = ({ mode, clientId, resetSucce
             return;
         }
 
-        const callbackURL = '/';
+        const callbackURL = '/plants';
 
         if (isSignup) {
             const result = await authClient.signUp.email({
@@ -162,7 +162,7 @@ const AuthScreen: React.FunctionComponent<Props> = ({ mode, clientId, resetSucce
             return;
         }
 
-        router.push('/');
+        router.push('/plants');
         router.refresh();
     }, [router]);
 
@@ -227,12 +227,14 @@ const AuthScreen: React.FunctionComponent<Props> = ({ mode, clientId, resetSucce
     return (
         <main className={classes} {...props}>
             <div className={styles.hero}>
-                <div className={styles.logo}>
-                    <Sprout size="2.75rem" aria-hidden />
-                </div>
-                <h1>
-                    Sprout
-                </h1>
+                <Link className={styles.home} href="/">
+                    <div className={styles.logo}>
+                        <Sprout size="2.75rem" aria-hidden />
+                    </div>
+                    <h1>
+                        Sprout
+                    </h1>
+                </Link>
                 <p className={styles.sub}>
                     Track your plants, never miss a watering.
                 </p>

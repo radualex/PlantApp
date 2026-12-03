@@ -44,11 +44,29 @@ describe('Next.js', () => {
             status: HttpStatus.TemporaryRedirect,
             location: 'http://localhost:3000/login'
         }, {
+            label: 'lets a signed-out user reach the landing page',
+            url: 'http://localhost:3000/',
+            cookie: '',
+            status: HttpStatus.Ok,
+            location: undefined
+        }, {
+            label: 'redirects a signed-out homescreen launch to login',
+            url: 'http://localhost:3000/?source=homescreen',
+            cookie: '',
+            status: HttpStatus.TemporaryRedirect,
+            location: 'http://localhost:3000/login'
+        }, {
             label: 'redirects a signed-in user away from login',
             url: 'http://localhost:3000/login',
             cookie: 'better-auth.session_token=session-token-value',
             status: HttpStatus.TemporaryRedirect,
-            location: 'http://localhost:3000/'
+            location: 'http://localhost:3000/plants'
+        }, {
+            label: 'redirects a signed-in user away from the landing page',
+            url: 'http://localhost:3000/',
+            cookie: 'better-auth.session_token=session-token-value',
+            status: HttpStatus.TemporaryRedirect,
+            location: 'http://localhost:3000/plants'
         }, {
             label: 'lets a signed-in user reach a reset-password link',
             url: 'http://localhost:3000/reset-password/abc',

@@ -1,0 +1,26 @@
+@reference '../../../app/globals.css';
+
+.root {
+    @apply border-b border-line;
+
+    /* iOS reports 0 here in some standalone installs, so the minimum is what actually clears the status bar. */
+    padding-top: max(3.5rem, env(safe-area-inset-top));
+
+    @variant tablet {
+        padding-top: env(safe-area-inset-top);
+    }
+}
+
+.inner {
+    @apply
+        mx-auto flex min-h-17 w-full max-w-page items-center justify-between gap-3 px-5
+        md:px-8
+        lg:px-10
+    ;
+}
+
+.wordmark {
+    @apply
+        inline-flex items-center gap-2 text-[1.125rem] font-extrabold tracking-[-0.02em] text-green-900
+    ;
+}

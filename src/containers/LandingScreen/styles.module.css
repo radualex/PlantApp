@@ -1,0 +1,109 @@
+@reference '../../app/globals.css';
+
+.root {
+    @apply bg-bg text-ink;
+}
+
+.container {
+    @apply
+        mx-auto w-full max-w-page px-5
+        md:px-8
+        lg:px-10
+    ;
+}
+
+.hero {
+    @apply
+        pt-10 pb-12
+        md:pt-14 md:pb-16
+        lg:pt-18 lg:pb-20
+    ;
+}
+
+.heroGrid {
+    @apply grid items-center gap-10;
+    grid-template-columns: minmax(0, 1fr);
+
+    @variant desktop {
+        grid-template-columns: minmax(0, 1fr) 29rem;
+        gap: 3.5rem;
+    }
+}
+
+.heroCopy {
+    @apply
+        max-w-136
+        desktop:max-w-none
+    ;
+}
+
+.eyebrow {
+    @apply text-[0.75rem] font-extrabold tracking-widest text-ink-soft uppercase;
+}
+
+.title {
+    @apply
+        mt-3.5 text-[1.75rem] leading-[1.08] font-extrabold tracking-[-0.028em] text-green-900
+        tablet:text-[2.25rem]
+        desktop:text-[2.75rem]
+    ;
+    text-wrap: balance;
+}
+
+.lede {
+    @apply
+        mt-4.5 max-w-lg text-[1.0625rem] leading-[1.55] text-ink-soft
+        desktop:text-[1.125rem]
+    ;
+}
+
+.ctas {
+    @apply mt-7;
+}
+
+.heroImage {
+    @apply block h-auto w-full max-w-116;
+    margin-inline: auto;
+}
+
+.section {
+    @apply
+        py-13
+        md:py-17
+        lg:py-20
+    ;
+}
+
+.band {
+    @apply border-y border-line bg-surface-2;
+}
+
+.head {
+    @apply
+        mb-7
+        desktop:mb-9
+    ;
+}
+
+.heading {
+    @apply
+        text-[1.75rem] leading-[1.15] font-extrabold tracking-[-0.022em] text-green-900
+        tablet:text-[2.25rem]
+        desktop:text-[2.75rem]
+    ;
+}
+
+.secNum {
+    @apply
+        mr-2.5 inline-block align-[0.28em] text-[0.8125rem] font-extrabold tracking-[0.06em]
+        text-green-700
+    ;
+}
+
+.finalInner {
+    @apply max-w-xl;
+}
+
+.finalText {
+    @apply mt-3 text-ink-soft;
+}

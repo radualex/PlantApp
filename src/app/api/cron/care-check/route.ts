@@ -53,7 +53,7 @@ export const GET = async (request: Request) => {
 
         const payload = {
             ...buildCareNotification(pendingTasks),
-            url: '/'
+            url: '/plants'
         };
         const result = await sendPushToSubscriptions(userSubscriptions, payload);
 

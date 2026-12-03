@@ -66,7 +66,7 @@ globalThis.addEventListener('notificationclick', (event) => {
             includeUncontrolled: true }).then((clients) => {
             const open = clients.find((client) => { return 'focus' in client; });
             if (open) return open.focus();
-            return globalThis.clients.openWindow(event.notification.data?.url || '/');
+            return globalThis.clients.openWindow(event.notification.data?.url || '/plants');
         })
     );
 });
@@ -85,7 +85,7 @@ globalThis.addEventListener('push', (event) => {
             tag: payload.tag,
             icon: '/icon-192.png',
             badge: '/icon-192.png',
-            data: { url: payload.url || '/' }
+            data: { url: payload.url || '/plants' }
         })
     );
 });

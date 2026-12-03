@@ -172,7 +172,7 @@ describe('<AuthScreen />', () => {
                 password: 'secret-pass'
             });
         });
-        expect(pushMock).toHaveBeenCalledWith('/');
+        expect(pushMock).toHaveBeenCalledWith('/plants');
     });
 
     it('shows the sign-in error the auth service returns', async () => {
@@ -256,10 +256,10 @@ describe('<AuthScreen />', () => {
                 name: 'Ada Lovelace',
                 email: 'ada@example.com',
                 password: 'fakepass1!',
-                callbackURL: '/'
+                callbackURL: '/plants'
             });
         });
-        expect(pushMock).toHaveBeenCalledWith('/');
+        expect(pushMock).toHaveBeenCalledWith('/plants');
     });
 
     it('shows the sign-up error the auth service returns', async () => {
@@ -340,7 +340,7 @@ describe('<AuthScreen />', () => {
                 }
             });
         });
-        expect(pushMock).toHaveBeenCalledWith('/');
+        expect(pushMock).toHaveBeenCalledWith('/plants');
     });
 
     it('reports a missing Google credential without calling the auth service', async () => {

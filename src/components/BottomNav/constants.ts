@@ -7,7 +7,7 @@ export const TABS: Tab[] = [{
     id: 'plants',
     label: 'My Plants',
     icon: Sprout,
-    href: '/'
+    href: '/plants'
 }, {
     id: 'identify',
     label: 'Identify',

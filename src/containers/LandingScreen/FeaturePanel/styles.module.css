@@ -1,0 +1,70 @@
+@reference '../../../app/globals.css';
+
+.root {
+    @apply
+        border-y border-line bg-surface-2 py-13
+        md:py-17
+        lg:py-20
+    ;
+}
+
+.container {
+    @apply
+        mx-auto w-full max-w-page px-5
+        md:px-8
+        lg:px-10
+    ;
+}
+
+.head {
+    @apply
+        mb-7
+        desktop:mb-9
+    ;
+}
+
+.heading {
+    @apply
+        text-[1.75rem] leading-[1.15] font-extrabold tracking-[-0.022em] text-green-900
+        tablet:text-[2.25rem]
+        desktop:text-[2.75rem]
+    ;
+}
+
+.secNum {
+    @apply
+        mr-2.5 inline-block align-[0.28em] text-[0.8125rem] font-extrabold tracking-[0.06em]
+        text-green-700
+    ;
+}
+
+.panel {
+    @apply list-none overflow-hidden rounded-card bg-surface p-0 shadow-card;
+}
+
+.row {
+    @apply
+        grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-3.5 gap-y-2 border-t border-line-soft p-5
+        tablet:grid-cols-[auto_12rem_minmax(0,1fr)] tablet:items-center tablet:gap-x-6 tablet:gap-y-5
+        tablet:px-7 tablet:py-6
+    ;
+
+    &:first-child {
+        border-top: 0;
+    }
+}
+
+.icon {
+    @apply text-green-700;
+}
+
+.title {
+    @apply text-[1.0625rem] leading-[1.3] font-bold tracking-[-0.01em] text-green-900;
+}
+
+.text {
+    @apply
+        col-span-2 max-w-136 text-[0.9375rem] text-ink-soft
+        tablet:col-span-1
+    ;
+}

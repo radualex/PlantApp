@@ -216,3 +216,11 @@
     clip-path: inset(50%);
     white-space: nowrap;
 }
+
+@utility ui-text-link {
+    @apply font-bold text-green-700 underline-offset-4;
+
+    &:hover {
+        @apply text-green-900 underline;
+    }
+}
