@@ -11,7 +11,11 @@ import { getResetTokenStatus } from '@/services/server/auth/reset';
 
 export const metadata: Metadata = {
     title: 'Choose a new password',
-    description: 'Set a new password for your Sprout account.'
+    description: 'Set a new password for your Sprout account.',
+    robots: {
+        index: false,
+        follow: false
+    }
 };
 
 interface Props {

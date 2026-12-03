@@ -9,7 +9,11 @@ import ForgotPasswordScreen from '@/containers/ForgotPasswordScreen';
 
 export const metadata: Metadata = {
     title: 'Reset your password',
-    description: 'Request a password reset link for your Sprout account.'
+    description: 'Request a password reset link for your Sprout account.',
+    robots: {
+        index: false,
+        follow: false
+    }
 };
 
 const ForgotPasswordPage = async () => {

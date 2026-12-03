@@ -166,6 +166,9 @@ const config = configure([{
                 label: 'Auth',
                 matches: /(?:\/lib\/auth|\/auth\/|\.\.\/auth)/.source
             }, {
+                label: 'Lib',
+                matches: /\/lib\//.source
+            }, {
                 label: 'Routes',
                 matches: /\/route$/.source
             }, {

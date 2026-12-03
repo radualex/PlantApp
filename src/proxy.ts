@@ -34,5 +34,5 @@ export const proxy = (request: NextRequest) => {
 // Matcher must be a plain string constant for Turbopack to statically analyze
 // it, so `unicorn/prefer-string-raw` is disabled for this file in eslint.config.mjs.
 export const config = {
-    matcher: ['/((?!api|_next/static|_next/image|.*\\.(?:svg|png|ico|webmanifest|js)$).*)']
+    matcher: ['/((?!api|_next/static|_next/image|robots\\.txt|sitemap\\.xml|.*\\.(?:svg|png|ico|webmanifest|js)$).*)']
 };
